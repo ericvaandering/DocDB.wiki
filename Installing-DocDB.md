@@ -22,7 +22,7 @@ and the apache web server.
 
      Please see <a href="http://www-btev.fnal.gov/cgi-bin/public/DocDB/ShowDocument?docid=140">BTeV-doc-140</a>
      for a complete description of DocDB.
-* [[identify resources|resources]] 
+* [[identify resources|Identify-Resources-for-DocDB]] 
 * [[security considerations|security]] 
 * [[install MySQL and start mysqld|mysql]] 
 * get DocDB as a .zip file from the releases section of GitHub. We strongly recommend that you use the latest  release. The head of the repository may be unstable and likely to cause disfunction. 
@@ -38,4 +38,3 @@ Other branches of the code are used only for development purposes.
 * Migrating from one version to another is done using the migration scripts. The DocDB schema has not changed in years, so no further instructions are provided.
 * Send questions to 
     <a href="mailto:docdb-users@fnal.gov">docdb-users@fnal.gov</A>
-
