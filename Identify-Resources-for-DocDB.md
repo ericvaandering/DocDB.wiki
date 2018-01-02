@@ -37,8 +37,8 @@
      </tr>
    </table>
 
-       The public DocDB directory contains links to selected 
-       cgi scripts in the private DocDB directory.
+The public DocDB directory contains links to selected 
+cgi scripts in the private DocDB directory.
 
    Note that the MySQL database is accessed by the cgi scripts but should not 
    live under any web accessable directory.
