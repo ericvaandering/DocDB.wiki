@@ -1,6 +1,4 @@
-# Identify Resources for DocDB
-
-   Disk space is needed for the mysql database, DocDB (both cgi and html), 
+Disk space is needed for the mysql database, DocDB (both cgi and html), 
    and the documents themselves.  The DocDB scripts require about 3 MB.
    At this time, the BTeV document database contains 2500+ documents 
    and uses about 5 MB for the database and 11 GB for the document 
