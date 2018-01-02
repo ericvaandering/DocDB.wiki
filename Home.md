@@ -1,3 +1,3 @@
 Welcome to the DocDB wiki!
 
-[[Installation instructions|Installation]] 
+[[Installation instructions|Installing-DocDB]] 
