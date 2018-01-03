@@ -12,7 +12,7 @@ See [[customizing DocDB|setup-docdb]] for more.
 
 ## DocDB Security Models
 
-Currently DocDB has two possible security models. You have to pick one for each
+Currently DocDB has four possible security models. You have to pick one for each
 instance. (However, two instances may share the same MySQL data and document
 files. More on this later.)<p>
 
@@ -60,14 +60,22 @@ there are a number of advantages too:
 
 Read access to _files_ within documents is still controlled by shared group.  
 
+### Shibboleth
+
+This access mode is provided as an example and is customized to use at CERN with the Shibboleth single sign on (SSO) scheme used at CERN. However, it could be easily adapted for other installations. Group membership for individuals is almost exclusively determined by the SSO system and those groups are mapped into DocDB groups.
+
+### Fermilab SSO
+
+Also provided as an example. This is similar to Shibboleth, however Fermilab has a large user base with certificates, so there are parts of this setup that also set groups by determining which certificate(s) belong to the same user.
+
 ### Multi-mode access
 
 Each instance must have an access method, but in the same way that you can set
-up a public area for publicly accessible documents, you can set up certificate
+up a public area for publicly accessible documents, you can set up a combination of SSO, certificate,
 and HTTP Basic areas. Either one can be made _read-only_, but in practice
 you'd want to set up the HTTP authorization as read-only. This allows you to
 require users uploading documents or changing meta-info to be authorized by a
-secure certificate, but allows users without a certificate (e.g. travelers
+secure method, but allows users without a such a method (e.g. reviewers or travelers
 using an Internet Cafe) to have read-only access to the data. 
 
 ## Administrators and Groups
