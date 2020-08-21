@@ -6,6 +6,6 @@
 * Linux
   * MySQL or MariaDB packages are available with your OS
 * other UNIX
-  * Get MySQL from <a href=http://www.mysql.com/>http://www.mysql.com/</a> or MariaDB from [https://mariadb.com/]         
+  * Get MySQL from <a href=http://www.mysql.com/>http://www.mysql.com/</a> or MariaDB from [https://mariadb.com/](https://mariadb.com/)
 * Create a mysql root administrator account with:
 	 `mysqladmin -u root password [some password]`
